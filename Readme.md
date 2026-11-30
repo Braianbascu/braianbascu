@@ -1,25 +1,21 @@
-<h1>Hola! mi nombre es Braian Issaac Bascuñan <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="30px"> 🚀</h1>
-<h2>Desarrollador Fullstack</h2>
+¡Hola! Soy Braian Isaac Bascuñan 👋
 
-### Sobre mi
-- Tengo 30 años y soy de Neuquen, Argentina.
-- Egresado de Henry con dos proyectos terminados, un proyecto individual orientado a Videojuegos y un PF orientado a comercializar actividades deportivas en la playa.
-- Pasantia de 1 mes y medio en la consultora MHL con un proyecto web terminado
-- Me considero una persona responsable que busca aprender y mejorar cada dia mis practicas.
-- Actualmente mejorando mis practicas y desarrollando proyectos individuales.
+Full Stack Developer Jr. | Estudiante de Tecnicatura Universitaria en Programación (UTN)
 
-### Technologies
-  ![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=flat&logo=javascript)
-  ![Typescript](https://img.shields.io/badge/-Typescript-333333?style=flat&logo=typescript)
-  ![HTML5](https://img.shields.io/badge/-HTML5-333333?style=flat&logo=HTML5)
-  ![CSS](https://img.shields.io/badge/-CSS-333333?style=flat&logo=CSS3&logoColor=1572B6)
-  ![React](https://img.shields.io/badge/-React-333333?style=flat&logo=react)
-  ![Redux](https://img.shields.io/badge/-Redux-333333?style=flat&logo=redux)
-  <br/>
-  ![Node.js](https://img.shields.io/badge/-Node.js-333333?style=flat&logo=node.js)
-  ![Express](https://img.shields.io/badge/-Express-333333?style=flat&logo=express)
-  ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-333333?style=flat&logo=postgresql)
-  ![Sequelize](https://img.shields.io/badge/-Sequelize-333333?style=flat&logo=sequelize)
+Soy desarrollador Full Stack Junior, con formación en desarrollo web y experiencia práctica en proyectos individuales y grupales. Actualmente estudio la Tecnicatura Universitaria en Programación en la Universidad Tecnológica Nacional (UTN), donde continúo fortaleciendo mis conocimientos en programación y lógica computacional.
+
+Durante mi formación en Henry trabajé en el desarrollo de aplicaciones web utilizando JavaScript, React, Node.js, Express y bases de datos SQL y NoSQL. Participé tanto en proyectos individuales como colaborativos, incorporando herramientas de trabajo en equipo, control de versiones y metodologías ágiles.
+
+También cuento con experiencia en una pasantía en consultora MHL, donde participé en el desarrollo de un proyecto web.
+
+Actualmente estoy enfocado en seguir mejorando mis habilidades técnicas, desarrollar nuevos proyectos y ampliar mis conocimientos en tecnologías de desarrollo de software.
+
+Me considero una persona responsable, organizada y comprometida con el aprendizaje continuo. Valoro el trabajo en equipo, la comunicación y la resolución de problemas.
+
+Mi objetivo es incorporarme a un equipo de desarrollo donde pueda aportar mis conocimientos, adquirir experiencia profesional y continuar creciendo como desarrollador.
+
+
+[![My Skills](https://skillicons.dev/icons?i=js,ts,react,nodejs,express,html,css,postgres,mongodb,python,git,github)](https://skillicons.dev)
 
 ### Contactame!
 <a href="https://www.linkedin.com/in/braian-isaac-bascuñan-3a8230268/">
