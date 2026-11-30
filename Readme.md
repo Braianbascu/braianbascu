@@ -6,7 +6,7 @@ Soy desarrollador Full Stack Junior, con formación en desarrollo web y experien
 
 Durante mi formación en Henry trabajé en el desarrollo de aplicaciones web utilizando JavaScript, React, Node.js, Express y bases de datos SQL y NoSQL. Participé tanto en proyectos individuales como colaborativos, incorporando herramientas de trabajo en equipo, control de versiones y metodologías ágiles.
 
-También cuento con experiencia en una pasantía en la consultora MHL, donde participé en el desarrollo de un proyecto web.
+También cuento con experiencia en una pasantía en la consultora MHL, donde participe en el desarrollo de un proyecto web.
 
 Actualmente estoy enfocado en seguir mejorando mis habilidades, desarrollar nuevos proyectos y ampliar mis conocimientos en tecnologías de desarrollo de software.
 
